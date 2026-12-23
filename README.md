@@ -1,6 +1,6 @@
 # Hi, I'm Calvin 👋
 
-I build practical software across **full-stack development, applied AI, computer vision, and agentic systems**, with a focus on turning ideas into usable products. Get to know me better at calvinwu.com
+I build practical software across **full-stack development, applied AI, computer vision, and agentic systems**, with a focus on turning ideas into usable products. Get to know me better at my [website!](https://www.calvinwu.com/)
 
 ## 🏆 Highlights
 
