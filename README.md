@@ -1,8 +1,6 @@
 # Hi, I'm Calvin 👋
 
-Computer Science student at **BINUS University**, specializing in **Artificial Intelligence**.
-
-I build practical software across **full-stack development, applied AI, computer vision, and agentic systems**, with a focus on turning ideas into usable products.
+I build practical software across **full-stack development, applied AI, computer vision, and agentic systems**, with a focus on turning ideas into usable products. Get to know me better at calvinwu.com
 
 ## 🏆 Highlights
 
